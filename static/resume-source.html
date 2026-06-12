@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MD AL AMIN — Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <style>
+      :root {
+        --ink: #1c1a15;
+        --muted: #5d574b;
+        --faint: #8a8374;
+        --gold: #a87f2f;
+        --gold-bright: #d4a853;
+        --line: #e8e2d4;
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+
+      @page { size: A4; margin: 0; }
+
+      html, body { width: 210mm; }
+
+      body {
+        font-family: "Inter", sans-serif;
+        font-size: 8.5pt;
+        line-height: 1.38;
+        color: var(--ink);
+        background: #fffdf8;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        padding: 7mm 14mm 5mm;
+      }
+
+      /* ===== header ===== */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        padding-bottom: 3.5mm;
+        border-bottom: 2px solid var(--gold-bright);
+        margin-bottom: 4mm;
+      }
+
+      h1 {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 19pt;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.1;
+      }
+
+      .role {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 9pt;
+        color: var(--gold);
+        margin-top: 1.5mm;
+      }
+
+      .contact {
+        text-align: right;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 7.6pt;
+        color: var(--muted);
+        line-height: 1.75;
+      }
+
+      .contact a { color: var(--muted); text-decoration: none; }
+      .contact b { color: var(--ink); font-weight: 500; }
+
+      /* ===== summary ===== */
+      .summary {
+        font-size: 8.6pt;
+        color: var(--muted);
+        margin-bottom: 4mm;
+      }
+      .summary b { color: var(--ink); font-weight: 600; }
+
+      /* ===== sections ===== */
+      h2 {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 8pt;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: var(--gold);
+        margin-bottom: 2mm;
+        display: flex;
+        align-items: center;
+        gap: 3mm;
+      }
+      h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+      section { margin-bottom: 2.8mm; }
+
+      /* ===== entries ===== */
+      .entry { margin-bottom: 2.3mm; break-inside: avoid; }
+      .entry:last-child { margin-bottom: 0; }
+
+      .entry-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+
+      h3 {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 9.8pt;
+        font-weight: 600;
+      }
+
+      .org { color: var(--muted); font-size: 9pt; margin-top: 0.4mm; }
+      .org b { color: var(--ink); font-weight: 600; }
+      .org a { color: var(--gold); text-decoration: none; }
+
+      .dates {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 7.6pt;
+        color: var(--faint);
+        white-space: nowrap;
+      }
+
+      ul { margin: 1.1mm 0 0; padding-left: 4.2mm; }
+      li { margin-bottom: 0.5mm; color: var(--muted); }
+      li::marker { color: var(--gold-bright); }
+      li b { color: var(--ink); font-weight: 600; }
+
+      /* ===== skills ===== */
+      .skills { display: grid; grid-template-columns: 32mm 1fr; row-gap: 1.1mm; column-gap: 4mm; }
+      .skills dt {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 7.6pt;
+        color: var(--faint);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        padding-top: 0.5mm;
+      }
+      .skills dd { color: var(--muted); }
+      .skills dd b { color: var(--ink); font-weight: 600; }
+
+      /* ===== highlights ===== */
+      .highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+      .hl {
+        border: 1px solid var(--line);
+        border-radius: 2.5mm;
+        padding: 2.2mm 3mm;
+        background: #fdfaf2;
+      }
+      .hl b {
+        display: block;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 12pt;
+        font-weight: 700;
+        color: var(--gold);
+        line-height: 1.2;
+      }
+      .hl span { font-size: 7.3pt; color: var(--muted); }
+
+      footer {
+        margin-top: 3mm;
+        padding-top: 2mm;
+        border-top: 1px solid var(--line);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 7pt;
+        color: var(--faint);
+        display: flex;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <header>
+        <div>
+          <h1>MD AL AMIN</h1>
+          <p class="role">Technical Lead &amp; Full Stack Engineer</p>
+        </div>
+        <div class="contact">
+          <b>hello@alamin.io</b> · <a href="https://alamin.io">alamin.io</a><br />
+          <a href="https://github.com/alaminio">github.com/alaminio</a> · <a href="https://www.linkedin.com/in/ioalamin">linkedin.com/in/ioalamin</a><br />
+          Kuala Lumpur, Malaysia (UTC+8)
+        </div>
+      </header>
+
+      <p class="summary">
+        Engineering leader with <b>10+ years</b> shipping production systems across <b>fintech, travel tech, e-commerce, and applied AI</b> —
+        for companies in Malaysia, the USA, Japan, and Bangladesh. I own architecture from data models to deployment,
+        lead distributed teams to on-time delivery, and still write code every day.
+      </p>
+
+      <section>
+        <h2>Highlights</h2>
+        <div class="highlights">
+          <div class="hl"><b>$3.5M</b><span>yearly revenue from OTA integrations — Booking.com, HomeAway, VRBO</span></div>
+          <div class="hl"><b>#1</b><span>built ryans.com, storefront of BD's largest computer chain</span></div>
+          <div class="hl"><b>6 / 4</b><span>companies across 4 countries, teams led remotely</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Technical Lead</h3>
+            <span class="dates">Dec 2024 — Present</span>
+          </div>
+          <p class="org"><b>Moby</b> (<a href="https://moby.my">moby.my</a>) · Financial services · Malaysia, remote</p>
+          <ul>
+            <li>Lead engineering across Moby's fintech suite — <b>MobyOmni</b> for business (POS, BNPL, invoicing, loans, loyalty, agentic AI) and <b>MobyOne</b> for retail (paylater, QR &amp; bill pay, insurance).</li>
+            <li>Own architecture from data models to deployment for <b>Shop Now, Pay Later</b> products — both conventional and Islamic financing.</li>
+            <li>Mentor developers and set the bar for quality, security, and reliability across a Go / Node.js / PostgreSQL stack.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Team Lead</h3>
+            <span class="dates">Aug 2023 — Nov 2024</span>
+          </div>
+          <p class="org"><b>Faible Inc</b> · Interactive storytelling platform · USA, remote</p>
+          <ul>
+            <li>Built an <b>AI storytelling engine</b> on ChatGPT and Gemini — context-aware, choice-driven stories where every reader decision branches the narrative in real time.</li>
+            <li>Led the full stack — React front end, Django backend — and shipped MVPs on aggressive timelines.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Team Lead</h3>
+            <span class="dates">Aug 2020 — Sep 2023</span>
+          </div>
+          <p class="org"><b>DreamOnline Ltd</b> (<a href="https://www.dreamonline.co.jp/">dreamonline.co.jp</a>) · Japan, remote</p>
+          <ul>
+            <li>Delivered a portfolio of applications for Japanese clients — booking systems, online education platforms, and more.</li>
+            <li>Built server-side rendered Next.js applications optimized for performance and SEO; managed AWS infrastructure and led distributed teams to consistent, on-time delivery.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Senior Software Developer</h3>
+            <span class="dates">Nov 2018 — Jul 2020</span>
+          </div>
+          <p class="org"><b>Ryans Computers</b> (<a href="https://www.ryans.com/">ryans.com</a>) · Bangladesh</p>
+          <ul>
+            <li>Created <b>ryans.com</b> — the e-commerce platform for Bangladesh's largest computer retail chain, serving 20+ branches nationwide.</li>
+            <li>Built the storefront in Laravel, wired real-time inventory sync over Node.js, and powered search across thousands of SKUs with Algolia; shipped cash-on-delivery and EMI payment flows.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Senior Software Engineer</h3>
+            <span class="dates">Mar 2016 — Oct 2018</span>
+          </div>
+          <p class="org"><b>W3Engineers Ltd</b> (left.io — now <a href="https://www.travelai.com/">TravelAI</a>) · Bangladesh</p>
+          <ul>
+            <li>Integrated <b>Booking.com, HomeAway, and VRBO</b> supply APIs powering a portfolio of travel brands (RentByOwner.com and 15+ others) — driving <b>$3.5M in yearly revenue</b>.</li>
+            <li>Built high-throughput Node.js services with RabbitMQ and Redis to sync millions of property listings and rates.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Full Stack Developer — Freelance</h3>
+            <span class="dates">Jan 2013 — Feb 2016</span>
+          </div>
+          <p class="org"><b>Upwork</b> · International clients</p>
+          <ul>
+            <li>Delivered web applications across multiple industries with top-rated client feedback.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt><dd><b>Go</b>, <b>JavaScript / TypeScript</b>, PHP, Python</dd>
+          <dt>Backend</dt><dd><b>Node.js</b>, Laravel, Django, REST &amp; GraphQL APIs, RabbitMQ, Redis, PostgreSQL, MongoDB</dd>
+          <dt>Frontend</dt><dd><b>React</b>, Next.js (SSR / SEO), performance optimization</dd>
+          <dt>AI / LLM</dt><dd>LLM integration &amp; orchestration (OpenAI, Gemini), context management, agentic workflows</dd>
+          <dt>Infrastructure</dt><dd>AWS, Docker, CI/CD, system design, event-driven architecture</dd>
+          <dt>Leadership</dt><dd>Distributed team leadership, mentoring, hiring, code review culture, technical direction</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry-head">
+          <p class="org"><b>BSc in Computer Science &amp; Engineering</b> · Dhaka International University, Bangladesh</p>
+          <span class="dates">2008 — 2012</span>
+        </div>
+      </section>
+
+    </div>
+  </body>
+</html>
