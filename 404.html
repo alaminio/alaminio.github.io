@@ -9,14 +9,15 @@
     <link rel="apple-touch-icon" href="/static/apple-touch-icon.png" />
     <meta name="theme-color" content="#080807" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
+    <link rel="preload" as="font" type="font/woff2" href="/static/fonts/space-grotesk-700.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/static/fonts/jetbrains-mono-400.woff2" crossorigin />
 
     <style>
+      @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 600; font-display: swap; src: url(/static/fonts/space-grotesk-600.woff2) format("woff2"); }
+      @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 700; font-display: swap; src: url(/static/fonts/space-grotesk-700.woff2) format("woff2"); }
+      @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url(/static/fonts/jetbrains-mono-400.woff2) format("woff2"); }
+      @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url(/static/fonts/jetbrains-mono-500.woff2) format("woff2"); }
+
       :root {
         --bg: #080807;
         --ink: #ede9e0;
