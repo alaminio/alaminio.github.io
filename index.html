@@ -22,19 +22,19 @@
       property="og:description"
       content="Technical Lead with 10+ years of experience architecting fintech and enterprise systems, leading engineering teams across Malaysia, Japan, and the USA."
     />
-    <meta property="og:image" content="https://alamin.io/static/alamin.jpg" />
-    <meta property="og:image:width" content="720" />
-    <meta property="og:image:height" content="720" />
+    <meta property="og:image" content="https://alamin.io/static/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@alamin_io" />
     <meta name="twitter:title" content="MD AL AMIN — Technical Lead & Full Stack Engineer" />
     <meta
       name="twitter:description"
       content="Technical Lead with 10+ years of experience architecting fintech and enterprise systems, leading engineering teams across Malaysia, Japan, and the USA."
     />
-    <meta name="twitter:image" content="https://alamin.io/static/alamin.jpg" />
+    <meta name="twitter:image" content="https://alamin.io/static/og.png" />
 
     <script type="application/ld+json">
       {
@@ -791,6 +791,140 @@
         padding: 0.22rem 0.55rem;
       }
 
+      /* ============ selected work ============ */
+      .work-list {
+        display: grid;
+        gap: 1.4rem;
+        margin-top: 3rem;
+      }
+
+      .wcard {
+        position: relative;
+        background: rgba(18, 16, 12, 0.66);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 2.2rem;
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: 230px 1fr;
+        gap: 2.2rem;
+        transition: transform 0.3s, border-color 0.3s;
+      }
+
+      .wcard:hover {
+        transform: translateY(-4px);
+        border-color: rgba(212, 168, 83, 0.4);
+      }
+
+      .wcard::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          340px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(212, 168, 83, 0.13),
+          transparent 65%
+        );
+        opacity: 0;
+        transition: opacity 0.35s;
+        pointer-events: none;
+      }
+
+      .wcard:hover::before { opacity: 1; }
+
+      .wcard .num {
+        font-family: var(--mono);
+        font-size: 0.7rem;
+        color: var(--vio);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 0.6rem;
+      }
+
+      .wcard h3 {
+        font-family: var(--display);
+        font-size: 1.35rem;
+        font-weight: 600;
+        color: #f5f1e6;
+        margin-bottom: 0.35rem;
+      }
+
+      .wcard .where {
+        font-size: 0.82rem;
+        color: var(--ink-faint);
+        margin-bottom: 1.5rem;
+      }
+
+      .wcard .metric b {
+        display: block;
+        font-family: var(--display);
+        font-size: 2.1rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        background: var(--grad);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        line-height: 1.1;
+      }
+
+      .wcard .metric span {
+        font-family: var(--mono);
+        font-size: 0.72rem;
+        color: var(--ink-faint);
+      }
+
+      .wcard .rows {
+        display: grid;
+        gap: 1.05rem;
+        align-content: start;
+      }
+
+      .wcard .row {
+        display: grid;
+        grid-template-columns: 88px 1fr;
+        gap: 1.1rem;
+      }
+
+      .wcard .row b {
+        font-family: var(--mono);
+        font-size: 0.68rem;
+        font-weight: 500;
+        color: var(--amber);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        padding-top: 0.25rem;
+      }
+
+      .wcard .row p {
+        font-size: 0.92rem;
+        color: var(--ink-muted);
+        line-height: 1.65;
+      }
+
+      .wcard .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-top: 0.3rem;
+      }
+
+      .wcard .tags span {
+        font-family: var(--mono);
+        font-size: 0.7rem;
+        color: var(--ink-faint);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 0.22rem 0.55rem;
+      }
+
+      @media (max-width: 860px) {
+        .wcard { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.7rem; }
+        .wcard .where { margin-bottom: 1rem; }
+        .wcard .row { grid-template-columns: 1fr; gap: 0.3rem; }
+        .wcard .row b { padding-top: 0; }
+      }
+
       /* ============ marquee ============ */
       .marquee-wrap {
         padding: 4.5rem 0;
@@ -1134,7 +1268,8 @@
         <nav class="nav-links" aria-label="Primary">
           <a href="#about"><span class="idx">01</span>about</a>
           <a href="#expertise"><span class="idx">02</span>expertise</a>
-          <a href="#experience"><span class="idx">03</span>experience</a>
+          <a href="#work"><span class="idx">03</span>work</a>
+          <a href="#experience"><span class="idx">04</span>experience</a>
           <a href="#contact" class="cta">./contact</a>
         </nav>
 
@@ -1154,8 +1289,9 @@
       <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
         <a href="#about"><span class="idx">01</span>about</a>
         <a href="#expertise"><span class="idx">02</span>expertise</a>
-        <a href="#experience"><span class="idx">03</span>experience</a>
-        <a href="#contact"><span class="idx">04</span>contact</a>
+        <a href="#work"><span class="idx">03</span>work</a>
+        <a href="#experience"><span class="idx">04</span>experience</a>
+        <a href="#contact"><span class="idx">05</span>contact</a>
       </nav>
     </header>
 
@@ -1393,11 +1529,110 @@
         </div>
       </div>
 
+      <!-- ============ SELECTED WORK ============ -->
+      <section class="section" id="work">
+        <div class="container">
+          <div class="reveal">
+            <p class="kicker">03 — Selected Work</p>
+            <h2 class="section-title">Proof, not <span class="serif grad">promises</span></h2>
+          </div>
+
+          <div class="work-list">
+            <article class="wcard reveal">
+              <div class="meta">
+                <p class="num">case 01 — travel tech</p>
+                <h3>OTA Supply Engine</h3>
+                <p class="where">left.io / TravelAI · 2016 — 2018</p>
+                <div class="metric">
+                  <b>$3.5M</b>
+                  <span>yearly revenue driven</span>
+                </div>
+              </div>
+              <div class="rows">
+                <div class="row">
+                  <b>Problem</b>
+                  <p>A portfolio of 15+ travel brands — RentByOwner.com among them — needed live vacation-rental inventory from the world's biggest OTAs: millions of listings whose prices and availability change constantly.</p>
+                </div>
+                <div class="row">
+                  <b>Built</b>
+                  <p>A Node.js ingestion layer integrating the Booking.com, HomeAway, and VRBO supply APIs, with RabbitMQ pipelines and Redis caching keeping listings and rates in sync at high throughput.</p>
+                </div>
+                <div class="row">
+                  <b>Outcome</b>
+                  <p>One supply engine powering the booking funnel across the entire brand portfolio — $3.5M in yearly revenue.</p>
+                </div>
+                <div class="tags">
+                  <span>Node.js</span><span>RabbitMQ</span><span>Redis</span><span>OTA APIs</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="wcard reveal">
+              <div class="meta">
+                <p class="num">case 02 — applied AI</p>
+                <h3>AI Story Engine</h3>
+                <p class="where">Faible Inc · 2023 — 2024</p>
+                <div class="metric">
+                  <b>2 LLMs</b>
+                  <span>ChatGPT + Gemini, orchestrated</span>
+                </div>
+              </div>
+              <div class="rows">
+                <div class="row">
+                  <b>Problem</b>
+                  <p>Interactive fiction where readers steer the plot needs an AI that remembers — characters, tone, and stakes have to stay coherent no matter which branch a reader takes.</p>
+                </div>
+                <div class="row">
+                  <b>Built</b>
+                  <p>An LLM orchestration layer over ChatGPT and Gemini with context management for long sessions — generating stories from existing tales or entirely new ideas. React front end, Django backend.</p>
+                </div>
+                <div class="row">
+                  <b>Outcome</b>
+                  <p>Read-and-play story experiences where every reader choice branches the narrative in real time, without losing the thread.</p>
+                </div>
+                <div class="tags">
+                  <span>React</span><span>Django</span><span>OpenAI</span><span>Gemini</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="wcard reveal">
+              <div class="meta">
+                <p class="num">case 03 — e-commerce</p>
+                <h3>ryans.com</h3>
+                <p class="where">Ryans Computers · 2018 — 2020</p>
+                <div class="metric">
+                  <b>#1</b>
+                  <span>computer retailer in Bangladesh</span>
+                </div>
+              </div>
+              <div class="rows">
+                <div class="row">
+                  <b>Problem</b>
+                  <p>Bangladesh's largest computer chain sold through 20+ physical branches — but had no online channel to match its retail footprint.</p>
+                </div>
+                <div class="row">
+                  <b>Built</b>
+                  <p>A Laravel storefront with Node.js services syncing live branch-level inventory, Algolia search across thousands of SKUs, and cash-on-delivery plus EMI payment flows.</p>
+                </div>
+                <div class="row">
+                  <b>Outcome</b>
+                  <p>ryans.com became the chain's national online channel — the storefront of the country's #1 computer retailer.</p>
+                </div>
+                <div class="tags">
+                  <span>Laravel</span><span>Node.js</span><span>Algolia</span><span>payments</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- ============ EXPERIENCE ============ -->
       <section class="section" id="experience">
         <div class="container">
           <div class="reveal">
-            <p class="kicker">03 — Experience</p>
+            <p class="kicker">04 — Experience</p>
             <h2 class="section-title">A decade of <span class="serif grad">shipping</span></h2>
           </div>
 
@@ -1490,7 +1725,7 @@
       <!-- ============ CONTACT ============ -->
       <section class="contact" id="contact">
         <div class="container">
-          <p class="kicker reveal">04 — Contact</p>
+          <p class="kicker reveal">05 — Contact</p>
           <h2 class="reveal">Let's build something <span class="serif grad">worth shipping.</span></h2>
           <p class="sub reveal">
             Scaling a fintech platform, starting an ambitious product, or
@@ -1610,7 +1845,7 @@
       sections.forEach((s) => spy.observe(s));
 
       /* cursor glow on cards */
-      document.querySelectorAll(".xcard").forEach((card) => {
+      document.querySelectorAll(".xcard, .wcard").forEach((card) => {
         card.addEventListener("pointermove", (e) => {
           const r = card.getBoundingClientRect();
           card.style.setProperty("--mx", e.clientX - r.left + "px");
